@@ -1,0 +1,9 @@
+node_modules/
+*.vsix
+.DS_Store
+*.log
+.vscode-test/
+.vscode/extensions.json
+
+.history
+.temp-tree-view

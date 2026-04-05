@@ -1,0 +1,36 @@
+# Папки с исходниками (не нужны в готовом расширении)
+.vscode/**
+.git/**
+.github/**
+node_modules/**
+.history
+.temp-tree-view
+
+# Файлы разработки
+*.vsix
+*.log
+*.map
+.DS_Store
+Thumbs.db
+
+# Конфигурационные файлы (не нужны в расширении)
+.gitignore
+.vscodeignore
+jsconfig.json
+tsconfig.json
+
+# Документация (опционально - можно оставить)
+# README.md - лучше оставить, он покажется в VS Code
+# LICENSE - лучше оставить
+# CHANGELOG.md - лучше оставить
+
+# Папки с тестами
+test/**
+tests/**
+**/test/**
+**/tests/**
+
+# Временные файлы
+*.tmp
+*.temp
+*~

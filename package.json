@@ -1,0 +1,64 @@
+{
+    "name": "vscode-gpt-watcher",
+    "displayName": "GPT Context Watcher",
+    "description": "Автоматическое отслеживание файлов для DeepSeek/GPT",
+    "version": "1.0.0",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/nior21/vscode-gpt-watcher"
+    },
+    "categories": [
+        "Other"
+    ],
+    "activationEvents": [
+        "onCommand:gpt-watcher.start",
+        "onCommand:gpt-watcher.stop",
+        "onCommand:gpt-watcher.status",
+        "onCommand:gpt-watcher.copy-all"
+    ],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "gpt-watcher.start",
+                "title": "GPT Watcher: Начать отслеживание"
+            },
+            {
+                "command": "gpt-watcher.stop",
+                "title": "GPT Watcher: Остановить отслеживание"
+            },
+            {
+                "command": "gpt-watcher.status",
+                "title": "GPT Watcher: Показать статус"
+            },
+            {
+                "command": "gpt-watcher.copy-all",
+                "title": "GPT Watcher: Скопировать все файлы"
+            }
+        ],
+        "configuration": {
+            "title": "GPT Watcher",
+            "properties": {
+                "gptWatcher.extensions": {
+                    "type": "array",
+                    "default": [
+                        "bsl",
+                        "form",
+                        "xml",
+                        "mxlx",
+                        "mdo"
+                    ],
+                    "description": "Расширения файлов для отслеживания"
+                },
+                "gptWatcher.outputDir": {
+                    "type": "string",
+                    "default": "%USERPROFILE%\\Downloads\\GPT_Context",
+                    "description": "Базовая директория для экспорта"
+                }
+            }
+        }
+    }
+}
